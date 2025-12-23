@@ -1,0 +1,754 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Landing Page</title>
+  <!-- font awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- google fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+  <div id="wrapper">
+  <header id="header">
+			<div class="container-fluid">
+				<nav class="navbar navbar-expand-lg navbar-light">
+					<a class="navbar-brand" href="#">Corporate</a>
+					<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
+						aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+						<span class="navbar-toggler-icon"></span>
+					</button>
+					<div class="collapse navbar-collapse" id="navbarNav">
+						<ul class="navbar-nav">
+							<li class="nav-item active"><a class="nav-link" href="#hero">Home</a></li>
+							<li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+							<li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+							<li class="nav-item"><a class="nav-link" href="#works">Works</a></li>
+							<li class="nav-item"><a class="nav-link" href="#team">Team</a></li>
+							<li class="nav-item"><a class="nav-link" href="#testimonial">Testimonial</a></li>
+							<li class="nav-item"><a class="nav-link" href="#pricing">Pricing</a></li>
+							<li class="nav-item"><a class="nav-link" href="#blog">Blog</a></li>
+							<li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+						</ul>
+					</div>
+				</nav>
+			</div>
+		</header>
+  <main>
+    <section id="hero" class="hero-block">
+      <div id="myCarousel" class="carousel slide" data-ride="carousel">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="0" class="active" aria-current="true"
+            aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+          <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active position-relative">
+
+            <img src="src/assets/img-hero1.jpg" alt="Home image 1" width="1920" height="600">
+
+            <div class="carousel-caption">
+              <h2>The perfect design for your website</h2>
+              <p>The perfect design for your website blends creativity, functionality, and user experience. It
+                captures
+                your brand’s identity, engages visitors, and guides them smoothly to your goals. With responsive
+                layouts, modern visuals, and clear navigation, a well-crafted design ensures your website looks
+                professional, builds trust, and leaves a lasting impression.</p>
+              <a class="btn btn-danger" href="#" role="button">Learn More <i class="fa-solid fa-chevron-right"></i></a>
+
+            </div>
+          </div>
+          <div class="carousel-item position-relative">
+            <img src="src/assets/img-hero2.jpg" alt="Home image 2" width="1920" height="600">
+            <div class="carousel-caption">
+              <h2>Start Your Future Financial Plan</h2>
+              <p>Start your future financial plan today by setting clear goals and taking control of your money. From
+                saving and investing to budgeting wisely, every step builds security and confidence. Planning early
+                helps you prepare for unexpected challenges, achieve dreams, and create lasting stability for yourself
+                and your loved ones.</p>
+              <a class="btn btn-danger" href="#" role="button">Learn More <i class="fa-solid fa-chevron-right"></i></a>
+            </div>
+          </div>
+          <div class="carousel-item position-relative">
+            <img src="src/assets/img-hero3.jpg" alt="Home image 3" width="1920" height="600">
+            <div class="carousel-caption">
+              <h2>Enjoy the Difference</h2>
+              <p>Enjoy the difference that true quality and care bring to your life. From thoughtful details to lasting
+                value, the right choice transforms ordinary moments into extraordinary experiences. It’s not just about
+                products or services—it’s about how they make you feel, creating satisfaction, trust, and joy in every
+                interaction.</p>
+              <a class="btn btn-danger" href="#" role="button">Learn More <i class="fa-solid fa-chevron-right"></i></a>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#myCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#myCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </section>
+    <section id="about" class="block about-block">
+      <div class="container-fluid">
+        <div class="title-holder">
+          <h2>About Us</h2>
+          <div class="subtitle">learn more about us</div>
+        </div>
+        <div class="row content-holder">
+          <div class="col-sm-6 image">
+            <img src="src/assets/img1.jpg" alt="Image Description">
+          </div>
+          <div class="col-sm-6">
+            <h3>We are committed to providing the best service</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et
+              dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex
+              ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu
+              fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt
+              mollit anim id est laborum.</p>
+            <div class="progress-block">
+              <h4>HTML / CSS / Javascript</h4>
+              <div class="progress">
+                <div class="progress-bar" role="progressbar" style="width: 25%;" aria-valuenow="25" aria-valuemin="0"
+                  aria-valuemax="100">25%</div>
+              </div>
+            </div>
+            <div class="progress-block">
+              <h4>Responsive</h4>
+              <div class="progress">
+                <div class="progress-bar" role="progressbar" style="width: 75%;" aria-valuenow="25" aria-valuemin="0"
+                  aria-valuemax="100">75%</div>
+              </div>
+            </div>
+            <div class="progress-block">
+              <h4>Photoshop</h4>
+              <div class="progress">
+                <div class="progress-bar" role="progressbar" style="width: 85%;" aria-valuenow="25" aria-valuemin="0"
+                  aria-valuemax="100">85%</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="services" class="block services-block">
+      <div class="container-fluid">
+        <div class="title-holder">
+          <h2>OUR SERVICES
+          </h2>
+          <div class="subtitle">services we provide
+          </div>
+          <div class="row">
+            <div class="col-sm-4 holder">
+              <div class="icon">
+                <i class="fas fa-clone"></i>
+              </div>
+              <h3>Responsive Design</h3>
+              <p>A responsive design adapts to any device, providing seamless user experience on desktop, tablet and
+                mobile. Choose us for a website with a responsive design, ensuring maximum reach and user satisfaction.
+              </p>
+            </div>
+            <div class="col-sm-4 holder">
+              <div class="icon">
+                <i class="fas fa-snowflake"></i>
+              </div>
+              <h3>Creative Design</h3>
+              <p>Unleash your brand's potential with our creative design services. From logos to websites, our team of
+                experts will craft visually stunning designs that capture your unique brand personality. Get creative
+                with us!</p>
+            </div>
+            <div class="col-sm-4 holder">
+              <div class="icon">
+                <i class="fas fa-plug"></i>
+              </div>
+              <h3>SEO Optimized</h3>
+              <p>Get your website to the top of search engine results with our SEO-optimized services. Our experts use
+                the latest techniques to boost your online visibility and drive more organic traffic to your site.
+                Optimize for success!</p>
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-sm-4 holder">
+              <div class="icon">
+                <i class="fas fa-desktop"></i>
+              </div>
+              <h3>Retina Ready</h3>
+              <p>Make your website stand out with our retina-ready designs. Our expert team creates visually stunning
+                graphics that look sharp and vibrant on high-resolution devices, providing an exceptional user
+                experience. Get ready for retina!</p>
+            </div>
+            <div class="col-sm-4 holder">
+              <div class="icon">
+                <i class="fas fa-trophy"></i>
+              </div>
+              <h3>Brower Compatibility</h3>
+              <p>Ensure your website works perfectly on all browsers with our browser compatibility services. Our team
+                of experts tests and optimizes your site to ensure it runs smoothly on every browser, providing a
+                seamless user experience. Be compatible with us!</p>
+            </div>
+            <div class="col-sm-4 holder">
+              <div class="icon">
+                <i class="fas fa-life-ring"></i>
+              </div>
+              <h3>Customer Support</h3>
+              <p>At our company, customer satisfaction is our top priority. That's why we offer top-notch customer
+                support, available 24/7 to answer any questions and resolve any issues. Trust us for exceptional
+                customer service every step of the way!</p>
+            </div>
+          </div>
+        </div>
+    </section>
+    <section id="works" class="block works-block">
+      <div class="container-fluid">
+        <div class="title-holder">
+          <h2>OUR WORKS</h2>
+          <div class="subtitle">portfolio we have created</div>
+        </div>
+        <div class="row portfoliolist">
+          <div class="col-sm-4">
+            <div class="portfolio-wrapper">
+              <a href="#">
+                <img src="src/assets/img2.jpg" alt="Image Description">
+                <div class="label text-center">
+                  <h3>Lonely Path</h3>
+                  <p>Web Design</p>
+                </div>
+              </a>
+            </div>
+          </div>
+          <div class="col-sm-4">
+            <div class="portfolio-wrapper">
+              <a href="#">
+                <img src="src/assets/img3.jpg" alt="Image Description">
+                <div class="label text-center">
+                  <h3>Lonely Path</h3>
+                  <p>Web Design</p>
+                </div>
+              </a>
+            </div>
+          </div>
+          <div class="col-sm-4">
+            <div class="portfolio-wrapper">
+              <a href="#">
+                <img src="src/assets/img4.jpg" alt="Image Description">
+                <div class="label text-center">
+                  <h3>Lonely Path</h3>
+                  <p>Web Design</p>
+                </div>
+              </a>
+            </div>
+          </div>
+          <div class="col-sm-4">
+            <div class="portfolio-wrapper">
+              <a href="#">
+                <img src="src/assets/img5.jpg" alt="Image Description">
+                <div class="label text-center">
+                  <h3>Lonely Path</h3>
+                  <p>Web Design</p>
+                </div>
+              </a>
+            </div>
+          </div>
+          <div class="col-sm-4">
+            <div class="portfolio-wrapper">
+              <a href="#">
+                <img src="src/assets/img6.jpg" alt="Image Description">
+                <div class="label text-center">
+                  <h3>Lonely Path</h3>
+                  <p>Web Design</p>
+                </div>
+              </a>
+            </div>
+          </div>
+          <div class="col-sm-4">
+            <div class="portfolio-wrapper">
+              <a href="#">
+                <img src="src/assets/img7.jpg" alt="Image Description">
+                <div class="label text-center">
+                  <h3>Lonely Path</h3>
+                  <p>Web Design</p>
+                </div>
+              </a>
+            </div>
+          </div>
+          <div class="col-sm-4">
+            <div class="portfolio-wrapper">
+              <a href="#">
+                <img src="src/assets/img8.jpg" alt="Image Description">
+                <div class="label text-center">
+                  <h3>Lonely Path</h3>
+                  <p>Web Design</p>
+                </div>
+              </a>
+            </div>
+          </div>
+          <div class="col-sm-4">
+            <div class="portfolio-wrapper">
+              <a href="#">
+                <img src="src/assets/img9.jpg" alt="Image Description">
+                <div class="label text-center">
+                  <h3>Lonely Path</h3>
+                  <p>Web Design</p>
+                </div>
+              </a>
+            </div>
+          </div>
+          <div class="col-sm-4">
+            <div class="portfolio-wrapper">
+              <a href="#">
+                <img src="src/assets/img10.jpg" alt="Image Description">
+                <div class="label text-center">
+                  <h3>Lonely Path</h3>
+                  <p>Web Design</p>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <nav aria-label="...">
+        <ul class="pagination">
+          <li class="page-item disabled">
+            <a class="page-link" href="#" tabindex="-1" aria-disabled="true">Previous</a>
+          </li>
+          <li class="page-item"><a class="page-link" href="#">1</a></li>
+          <li class="page-item active" aria-current="page">
+            <a class="page-link" href="#">2 <span class="sr-only">(current)</span></a>
+          </li>
+          <li class="page-item"><a class="page-link" href="#">3</a></li>
+          <li class="page-item">
+            <a class="page-link" href="#">Next</a>
+          </li>
+        </ul>
+      </nav>
+    </section>
+    <section id="team" class="block team-block">
+      <div class="container-fluid">
+        <div class="title-holder">
+          <h2>Our Teams</h2>
+          <div class="subtitle">some of our experts</div>
+        </div>
+        <div class="row">
+          <div class="col-sm-3">
+            <div class="image">
+              <img src="src/assets/team1.jpg" alt="Image Description">
+              <div class="overlay">
+                <div class="socials">
+                  <ul>
+                    <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                    <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+                    <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="content">
+              <h3>Gabriel Hart</h3>
+              <span class="designation">CEO</span>
+              <p>Gabriel, as CEO, leads with vision, passion and integrity, driving the company towards success. With a
+                focus on innovation and customer satisfaction, Gabriel is a decisive and inspiring leader.</p>
+            </div>
+          </div>
+          <div class="col-sm-3">
+            <div class="image">
+              <img src="src/assets/team2.jpg" alt="Image Description">
+              <div class="overlay">
+                <div class="socials">
+                  <ul>
+                    <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                    <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+                    <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="content">
+              <h3>Gabriel Hart</h3>
+              <span class="designation">CEO</span>
+              <p>Gabriel, as CEO, leads with vision, passion and integrity, driving the company towards success. With a
+                focus on innovation and customer satisfaction, Gabriel is a decisive and inspiring leader.</p>
+            </div>
+          </div>
+          <div class="col-sm-3">
+            <div class="image">
+              <img src="src/assets/team3.jpg" alt="Image Description">
+              <div class="overlay">
+                <div class="socials">
+                  <ul>
+                    <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                    <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+                    <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="content">
+              <h3>Gabriel Hart</h3>
+              <span class="designation">CEO</span>
+              <p>Gabriel, as CEO, leads with vision, passion and integrity, driving the company towards success. With a
+                focus on innovation and customer satisfaction, Gabriel is a decisive and inspiring leader.</p>
+            </div>
+          </div>
+          <div class="col-sm-3">
+            <div class="image">
+              <img src="src/assets/team4.jpg" alt="Image Description">
+              <div class="overlay">
+                <div class="socials">
+                  <ul>
+                    <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                    <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+                    <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="content">
+              <h3>Gabriel Hart</h3>
+              <span class="designation">CEO</span>
+              <p>Gabriel, as CEO, leads with vision, passion and integrity, driving the company towards success. With a
+                focus on innovation and customer satisfaction, Gabriel is a decisive and inspiring leader.</p>
+            </div>
+          </div>
+          <div class="col-sm-3">
+            <div class="image">
+              <img src="src/assets/team5.jpg" alt="Image Description">
+              <div class="overlay">
+                <div class="socials">
+                  <ul>
+                    <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                    <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+                    <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="content">
+              <h3>Gabriel Hart</h3>
+              <span class="designation">CEO</span>
+              <p>Gabriel, as CEO, leads with vision, passion and integrity, driving the company towards success. With a
+                focus on innovation and customer satisfaction, Gabriel is a decisive and inspiring leader.</p>
+            </div>
+          </div>
+          <div class="col-sm-3">
+            <div class="image">
+              <img src="src/assets/team6.jpg" alt="Image Description">
+              <div class="overlay">
+                <div class="socials">
+                  <ul>
+                    <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                    <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+                    <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="content">
+              <h3>Gabriel Hart</h3>
+              <span class="designation">CEO</span>
+              <p>Gabriel, as CEO, leads with vision, passion and integrity, driving the company towards success. With a
+                focus on innovation and customer satisfaction, Gabriel is a decisive and inspiring leader.</p>
+            </div>
+          </div>
+          <div class="col-sm-3">
+            <div class="image">
+              <img src="src/assets/team7.jpg" alt="Image Description">
+              <div class="overlay">
+                <div class="socials">
+                  <ul>
+                    <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                    <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+                    <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="content">
+              <h3>Gabriel Hart</h3>
+              <span class="designation">CEO</span>
+              <p>Gabriel, as CEO, leads with vision, passion and integrity, driving the company towards success. With a
+                focus on innovation and customer satisfaction, Gabriel is a decisive and inspiring leader.</p>
+            </div>
+          </div>
+          <div class="col-sm-3">
+            <div class="image">
+              <img src="src/assets/team8.jpg" alt="Image Description">
+              <div class="overlay">
+                <div class="socials">
+                  <ul>
+                    <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                    <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+                    <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="content">
+              <h3>Gabriel Hart</h3>
+              <span class="designation">CEO</span>
+              <p>Gabriel, as CEO, leads with vision, passion and integrity, driving the company towards success. With a
+                focus on innovation and customer satisfaction, Gabriel is a decisive and inspiring leader.</p>
+            </div>
+          </div>
+        </div>
+    </section>
+    <section id="testimonial" class="testimonial-block" style="background-image:url('src/assets/bg-testimonial.jpg');">
+      <div class="container-fluid">
+        <div class="title-holder">
+          <h2>Client Testimonials</h2>
+          <div class="subtitle">what client says about us</div>
+        </div>
+        <div id="myTestimonial" class="carousel slide" data-bs-ride="carousel">
+          <div class="carousel-indicators">
+            <button type="button" data-bs-target="#myTestimonial" data-bs-slide-to="0" class="active"
+              aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#myTestimonial" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#myTestimonial" data-bs-slide-to="2" aria-label="Slide 3"></button>
+          </div>
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <blockquote>
+                <p>Working with the corporate team has been a truly positive experience. Their professionalism,
+                  attention to detail and commitment to excellence has helped drive our business forward. We are
+                  grateful for their partnership.</p>
+                <cite>
+                  <span class="name">John Wills</span>
+                  <span class="designation">Manager</span>
+                </cite>
+              </blockquote>
+            </div>
+            <div class="carousel-item">
+              <blockquote>
+                <p>The corporate team consistently exceeds my expectations with their innovative solutions, exceptional
+                  customer service and commitment to success. It's a pleasure to partner with such a talented and
+                  dedicated group.</p>
+                <cite>
+                  <span class="name">Jasmine Perry</span>
+                  <span class="designation">Accountant</span>
+                </cite>
+              </blockquote>
+            </div>
+            <div class="carousel-item">
+              <blockquote>
+                <p>The corporate team delivers top-notch results every time. Their expertise, attention to detail and
+                  drive to succeed is unmatched. I am confident in their abilities and grateful for their partnership.
+                </p>
+                <cite>
+                  <span class="name">Rocky Johnson</span>
+                  <span class="designation">CEO</span>
+                </cite>
+              </blockquote>
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#myTestimonial" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#myTestimonial" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </div>
+    </section>
+    <section id="pricing" class="block pricing-block">
+      <div class="container-fluid">
+        <div class="title-holder">
+          <h2>Pricing & plans</h2>
+          <div class="subtitle">check our pricing & plans</div>
+        </div>
+        <div class="row">
+          <div class="col-sm-4">
+            <div class="heading">
+              <h3>Basic</h3>
+              <span class="price">£49</span>
+            </div>
+            <div class="content">
+              <ul class="list-group">
+                <li class="list-group-item">Wireframing</li>
+                <li class="list-group-item">Visual Design</li>
+                <li class="list-group-item">5 pages</li>
+                <li class="list-group-item">Free Hosting</li>
+                <li class="list-group-item">Support & Assistance</li>
+              </ul>
+            </div>
+            <div class="btn-holder">
+              <a href="#" class="btn btn-primary">Order Now</a>
+            </div>
+          </div>
+          <div class="col-sm-4 highlightedBlock">
+            <div class="heading">
+              <h3>Premium</h3>
+              <span class="price">£149</span>
+              <span class="ribbon">Popular</span>
+            </div>
+            <div class="content">
+              <ul class="list-group">
+                <li class="list-group-item">Wireframing</li>
+                <li class="list-group-item">Visual Design</li>
+                <li class="list-group-item">15 pages</li>
+                <li class="list-group-item">Free Hosting</li>
+                <li class="list-group-item">Support &amp; Assistance</li>
+              </ul>
+            </div>
+            <div class="btn-holder">
+              <a href="#" class="btn btn-primary">Order Now</a>
+            </div>
+          </div>
+          <div class="col-sm-4">
+            <div class="heading">
+              <h3>Ultimate</h3>
+              <span class="price">£349</span>
+            </div>
+            <div class="content">
+              <ul class="list-group">
+                <li class="list-group-item">Wireframing</li>
+                <li class="list-group-item">Visual Design</li>
+                <li class="list-group-item">Unlimited pages</li>
+                <li class="list-group-item">Free Hosting</li>
+                <li class="list-group-item">Support &amp; Assistance</li>
+              </ul>
+            </div>
+            <div class="btn-holder">
+              <a href="#" class="btn btn-primary">Order Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="blog" class="block blog-block">
+				<div class="container-fluid">
+					<div class="title-holder">
+						<h2>Latest From Blog</h2>
+						<div class="subtitle">get our latest news from blog</div>
+					</div>
+					<div class="row">
+						<div class="col-sm-4">
+							<div class="holder">
+								<div class="card">
+									<div class="image">
+										<img src="src/assets/blog1.jpg" alt="Image Description">
+									</div>
+									<div class="card-body">
+										<time datetime="2016-11-15">15 Nov 2016</time>
+										<h5 class="card-title"><a href="#">Coffee Lovers</a></h5>
+										<p class="card-text">Indulge in the perfect cup of coffee, made with love and hand-selected beans. Experience the ultimate coffee moment.</p>
+											<a href="#" class="btn btn-primary">Read More <i class="fas fa-chevron-right"></i></a>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="col-sm-4">
+							<div class="holder">
+								<div class="card">
+									<div class="image">
+										<img src="src/assets/blog2.jpg" alt="Image Description">
+									</div>
+									<div class="card-body">
+										<time datetime="2016-11-15">15 Nov 2016</time>
+										<h5 class="card-title"><a href="#">Tips for UI Design</a></h5>
+										<p class="card-text">Unleash your creativity with our UI design services. Experience intuitive, user-centered designs with seamless functionality.</p>
+											<a href="#" class="btn btn-primary">Read More <i class="fas fa-chevron-right"></i></a>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="col-sm-4">
+							<div class="holder">
+								<div class="card">
+									<div class="image">
+										<img src="src/assets/blog3.jpg" alt="Image Description">
+									</div>
+									<div class="card-body">
+										<time datetime="2016-11-15">15 Nov 2016</time>
+										<h5 class="card-title"><a href="#">Beautiful Day</a></h5>
+										<p class="card-text">Embrace the beauty of the day and let it bring you joy, peace, and happiness. Cherish every moment and make it unforgettable.</p>
+											<a href="#" class="btn btn-primary">Read More <i class="fas fa-chevron-right"></i></a>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+      <section id="contact" class="block contact-block">
+				<div class="title-holder">
+					<h2>Contact Us</h2>
+					<div class="subtitle">get connected with us</div>
+				</div>
+				<div class="container-fluid">
+					<form class="contact-form">
+						<div class="row">
+							<div class="col-sm-4">
+								<div class="form-group">
+									<input type="text" placeholder="Enter your Full Name" required>
+								</div>
+							</div>
+							<div class="col-sm-4">
+								<div class="form-group">
+									<input type="text" placeholder="Enter your Email Address" required>
+								</div>
+							</div>
+							<div class="col-sm-4">
+								<div class="form-group">
+									<input type="text" placeholder="Enter your Contact Number">
+								</div>
+							</div>
+						</div>
+						<div class="row" style="margin-top: 20px;">
+							<div class="col-sm-12">
+								<div class="form-group">
+									<textarea placeholder="Enter your Message" required></textarea>
+								</div>
+							</div>
+						</div>
+						<div class="btn-holder">
+							<button class="btn btn-primary">Submit</button>
+						</div>
+					</form>
+				</div>
+				<div class="google-map">
+					<iframe
+						src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d14048.211570060965!2d-0.1228208876550775!3d51.505942908931324!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2suk!4v1481805868782"
+						allowfullscreen></iframe>
+				</div>
+				<div class="container-fluid">
+					<div class="contact-info">
+						<ul >
+							<li style="justify-content: center;"><i class="fas fa-envelope" ></i> hello@domain.com</li>
+							<li><i class="fas fa-phone"></i> 000-000-0000</li>
+							<li><i class="fas fa-map-marker-alt"></i> London, United Kingdom</li>
+						</ul>
+					</div>
+				</div>
+			</section>
+  </main>
+  <footer id="footer">
+			<div class="container-fluid">
+				<div class="copyright">&copy; 2020 Corporate. All Right Reserved.</div>
+				<div class="socials">
+					<ul>
+						<li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+						<li><a href="#"><i class="fab fa-twitter"></i></a></li>
+						<li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
+					</ul>
+				</div>
+			</div>
+		</footer>
+</div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+
+</html>
